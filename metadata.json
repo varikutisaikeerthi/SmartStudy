@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy",
+  "description": "A personal study companion with secure user login, task planner, Pomodoro focus timer, interactive flashcards, and progress insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
